@@ -132,9 +132,8 @@ Living Room light is ON
 
 ## 4. 运行截图 + 图注
 
-> 请将你的终端运行截图保存到：`./docs/run-output.png`
+<img width="230" height="89" alt="image" src="https://github.com/user-attachments/assets/2a037d8a-9464-4c1c-a951-f00fe18899cb" />
 
-466f1bfe-5b1f-4813-9622-1092b8af4ee2.png
 
 **图 1 图注：**
 遥控器连续执行开灯、关灯后，调用 `undo` 能恢复到上一步状态，说明请求已被封装为命令对象，且调用者与接收者实现了解耦。
